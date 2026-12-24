@@ -3,12 +3,19 @@ Atividades realizadas no Google Sheets nas aulas de estatística da Fatec Taquar
 
 Temas abordados:
 
-Criação de gráficos
-Média
-Moda
-Mediana
-Desvio Padrão
-Correlação de Pearson
-Distribuição Normal
-Distribuição Binomial
+-Criação de gráficos
+
+-Média
+
+-Moda
+
+-Mediana
+
+-Desvio Padrão
+
+-Correlação de Pearson
+
+-Distribuição Normal
+
+-Distribuição Binomial
 
