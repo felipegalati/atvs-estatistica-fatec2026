@@ -1,2 +1,2 @@
 # atvs-estatistica-fatec2026
-Atividades realizadas nas aulas de estatística da Fatec Taquaritinga
+Atividades em Excel realizadas nas aulas de estatística da Fatec Taquaritinga 2026
